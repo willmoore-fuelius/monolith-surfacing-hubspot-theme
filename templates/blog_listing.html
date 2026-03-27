@@ -1,0 +1,13 @@
+<!--
+templateType: blog_listing
+isAvailableForNewContent: true
+label: Core Code - Blog listing
+-->
+
+{% extends "./layouts/base.html" %}
+{% block body %}
+<main id="main-content">
+  {% dnd_area 'main_content' class='body-container', label='Blog listing content' %}
+  {% end_dnd_area %}
+</main>
+{% endblock body %}

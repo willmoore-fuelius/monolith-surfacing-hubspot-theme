@@ -1,0 +1,15 @@
+<!--
+templateType: page
+isAvailableForNewContent: false
+enableDomainStylesheets: false
+label: Core Code - Playground
+screenshotPath: ../images/template-previews/theme_preview.png
+-->
+
+{% extends "./layouts/base.html" %}
+{% block body %}
+<main id="main-content">
+  {% dnd_area 'main_content' class='body-container', label='Main section' %}
+  {% end_dnd_area %}
+</main>
+{% endblock body %}
